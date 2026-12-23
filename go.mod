@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/kardianos/service v1.3.0
-	github.com/openziti/edge-api v0.36.1
+	github.com/openziti/edge-api v0.37.1
 	github.com/openziti/identity v1.0.145
 	github.com/openziti/sdk-golang v1.9.1
 	github.com/sirupsen/logrus v1.10.2
